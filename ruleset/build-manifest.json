@@ -3,7 +3,7 @@
   "source_branch": "master",
   "source_path": "rule/Clash",
   "output_directory": "ruleset",
-  "generated_at": "2026-12-26T21:19:24.119168+00:00",
+  "generated_at": "2026-12-27T21:50:27.009008+00:00",
   "converted": [
     {
       "source": "115/115.list",
@@ -8286,7 +8286,7 @@
     {
       "severity": "warning",
       "message": "ambiguous PROCESS-NAME preserved as logical or(process_name, package_name)",
-      "source": "/tmp/sing-box-rule-0jiku28t/repo/rule/Clash/Direct/Direct.list:266"
+      "source": "/tmp/sing-box-rule-waj6tx_p/repo/rule/Clash/Direct/Direct.list:266"
     }
   ]
 }
